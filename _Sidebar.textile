@@ -1,2 +1,0 @@
-"Getting Started":https://github.com/saeedsh92/Banner-Slider/wiki
-"initialize":https://stackoverflow.com/questions/38492103/override-getter-for-kotlin-data-class
